@@ -9,7 +9,7 @@
 | Compton Laser and Detectors | Dave Gaskell | | Halls | Dave Gaskell |
 | Moller Power Supplies and Magnets | In-Hall Magnet Hardware - Ellen Becker<br>Power Supplies - Sarin Phillips<br>Software - Scott Higgins | Hall A/C<br>DC Power<br>Controls | Halls | Don Jones |
 | Moller Target and Detectors | Hall A - Don Jones<br>Hall C - Dave Gaskell | Hall A<br>Hall C | Halls | Hall A - Don Jones<br>Hall C - Dave Gaskell |
- 
+| Parity Beam Modulation Systems | Magnet Hardware - Sarin Phillips<br>RF Hardware - Dave Gelhaar<br>Cabling/Controls - Nate Rider<br>Hall DAQ Interface - Ciprian Gal | DC Power<br>EESRF<br>I&C<br>Hall A/C | Halls | Ciprian Gal | 
 
 **<sup>1</sup>Operational Responsibility**: Ownership/Responsible contact for operations, group responsibilties
 
