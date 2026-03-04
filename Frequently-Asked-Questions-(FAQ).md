@@ -47,4 +47,4 @@ for the HCO/SRM System Box Power Supplies. But, a handful of the 41 BoxPSs aren'
 PSS-interlocked, so for these (TAG5C, PT0L02, BE3H05) SSG's sign-off is set to NA —
 this can be undone by-hand if need be, but the sign-off will remain NA until such time
 ## Q: How do I signoff on an unpowered component?  What about Masking?
-**A:** See https://ace.jlab.org/srm/links => “Unpowered vs Masked”
+**A:** See https://ace.jlab.org/srm/help => “Unpowered vs Masked”
