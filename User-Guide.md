@@ -18,7 +18,7 @@ The readiness process runs continuously year round, but there are discrete stage
 - **Operations**: End-user of readiness tracking - make decisions on establishing beam in the machine based on readiness of beam destinations.
 
 # Component Organization
-The machine components are placed together into a common **System ** if they share the same verification checklist and the same set of responsible groups, roughly meaning, if they are of the same type.  The set of Systems that make up the machine are further organized into a set of hierarchical categories, which provide additional taxonomy and allow hierarchical status reporting.
+The machine components are placed together into a common **System** if they share the same verification checklist and the same set of responsible groups, roughly meaning, if they are of the same type.  The set of Systems that make up the machine are further organized into a set of hierarchical categories, which provide additional taxonomy and allow hierarchical status reporting.
 
 # Component Signoff
 Each component has an ordered list of one or more responsible groups.  This list of assigned groups is determined based on the System the component belongs to.  A Component is not fully ready until all responsible groups have verified and marked that the Component is Ready.  The Signoff tab in the application is where Group staff perform the verifications.
