@@ -1,3 +1,4 @@
+# Frequently Asked Questions
 ## Q: When should I downgrade a component?
 **A:** When you work on a component, ALWAYS downgrade it if you are not the final signoff to ensure
 other affected groups get notified, or if the component is not operational for more than a shift. You can
