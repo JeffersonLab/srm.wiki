@@ -1,1 +1,1 @@
-Use the topic navigator panel to find topics!
+Use the `Pages` panel to find topics!
