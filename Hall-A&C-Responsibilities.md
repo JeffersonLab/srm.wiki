@@ -1,0 +1,12 @@
+| System | Operational Responsibility<sup>1</sup> | Group | Fiscal Responsibility<sup>2</sup> | System Integrator<sup>3</sup> |
+|--------|----------------------------------------|-------|-----------------------------------|-------------------------------|
+| General beamline and corrector magnets<br>_(including Hall C vertical and horizontal chicanes)_ | Magnet Hardware - Joe Meyer<br>Power Supplies - Sarin Phillip<br>Software - Scott Higgins | MagTest<br>DC Power<br>Controls | Accelerator | Hall C - Jay Benesch<br>Hall A - Yves Roblin |
+| Harps | Hardware - Nate Rider<br>Software - Scott Higgins | I&C<br>Controls | Accelerator | Hall A - Ciprian Gal<br>Hall C - Dave Gaskell |
+| BCMs<br>_(old+new)_ | Hardware - Nate Rider<br>Software - Scott Higgins | I&C<br>Controls | Accelerator/Halls | Dave Mack | 
+
+
+**<sup>1</sup>Operational Responsibility**: Ownership/Responsible contact for operations, group responsibilties
+
+**<sup>2</sup>Fiscal Responsibility**: Account for maintenance, replacements
+
+**<sup>3</sup>System Integrator**: Single point of contact to ensure system operational
