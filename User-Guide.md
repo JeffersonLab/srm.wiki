@@ -1,12 +1,3 @@
----
-- [Overview](#Overview)
-- [Process](#process)
-- [Roles](#roles)
-- [Organization](#organization)
-- [Signoff](#signoff)
-- [Reporting](#reporting)
----
-
 # Overview
 The System Readiness Manager (SRM) web application allows operations to remain abreast of the readiness state of the machine systems and their components.
 
