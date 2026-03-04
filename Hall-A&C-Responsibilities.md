@@ -3,6 +3,8 @@
 | General beamline and corrector magnets<br>_(including Hall C vertical and horizontal chicanes)_ | Magnet Hardware - Joe Meyer<br>Power Supplies - Sarin Phillip<br>Software - Scott Higgins | MagTest<br>DC Power<br>Controls | Accelerator | Hall C - Jay Benesch<br>Hall A - Yves Roblin |
 | Harps | Hardware - Nate Rider<br>Software - Scott Higgins | I&C<br>Controls | Accelerator | Hall A - Ciprian Gal<br>Hall C - Dave Gaskell |
 | BCMs<br>_(old+new)_ | Hardware - Nate Rider<br>Software - Scott Higgins | I&C<br>Controls | Accelerator/Halls | Dave Mack | 
+| BPMs and cavity monitors | Hardware - Nate Rider<br>Software - Scott Higgins | I&C<br>Controls | Accelerator/Halls | Ciprian Gal |
+| Hall C downstream<br>_("big BPMs")_ | Hardware - Nate Rider<br>Software - Scott Higgins | I&C<br>Controls | Hall C | John Musson |
 
 
 **<sup>1</sup>Operational Responsibility**: Ownership/Responsible contact for operations, group responsibilties
