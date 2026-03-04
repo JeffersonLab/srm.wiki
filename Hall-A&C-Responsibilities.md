@@ -6,6 +6,7 @@
 | BPMs and cavity monitors | Hardware - Nate Rider<br>Software - Scott Higgins | I&C<br>Controls | Accelerator/Halls | Ciprian Gal |
 | Hall C downstream<br>_("big BPMs")_ | Hardware - Nate Rider<br>Software - Scott Higgins | I&C<br>Controls | Hall C | John Musson |
 | Compton Power Supplies and Magnets<br>_(Hall C MBE Dipoles 3H05,7 H/V)_ | Magnet Hardware - Joe Meyer<br>Power Supplies - Sarin Phillip<br>Beam Optics A - Yves Roblin<br>Beam Optics C - Jay Benesch<br>Vacuum - Greg Marble<br>Software - Scott Higgins | MagTest<br>DC Power<br>HA APEL<br>HC APEL<br>Vacuum<br>Controls | Halls | Dave Gaskell |
+| Moller Power Supplies and Magnets | Hall A - Don Jones<br>Hall C - Dave Gaskell | Hall A<br>Hall C | Halls | Don Jones |
 
 **<sup>1</sup>Operational Responsibility**: Ownership/Responsible contact for operations, group responsibilties
 
