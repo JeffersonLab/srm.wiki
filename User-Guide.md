@@ -23,3 +23,5 @@ The machine components are placed together into a common **System** if they shar
 # Component Signoff
 Each component has an ordered list of one or more responsible groups.  This list of assigned groups is determined based on the System the component belongs to.  A Component is not fully ready until all responsible groups have verified and marked that the Component is Ready.  The Signoff tab in the application is where Group staff perform the verifications.  Each responsible group is encouraged to publish a checklist in SRM of what they're actually verifying when they indicate their component is Ready.
 
+# Reporting
+The SRM Reports tab provides a set of reports that help track progress during HCO.  These reports break down progress by **Beam Destination**, **Responsible Group**, and **Readiness Status**.
