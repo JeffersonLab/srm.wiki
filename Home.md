@@ -1,1 +1,1 @@
-Use the `Pages` panel to find topics!
+Content moved to [User Guide](https://jeffersonlab.github.io/srm/latest/)
